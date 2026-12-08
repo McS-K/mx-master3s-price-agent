@@ -15,14 +15,14 @@ PRODUCTS = [
     {
         "name": "Apple Watch 12, 42mm",
         "url": "https://www.idealo.es/precios/214033863/apple-watch-series-12-gps-42mm-aluminio-negro-correa-deportiva-negra-s-m.html",
-        "target": 70.0,         # Test value, replace with the real threshold later
-        "min_plausible": 400.0,  # Anything below is treated as a parsing error
+        "target": 400.0,         # Test value, replace with the real threshold later
+        "min_plausible": 300.0,  # Anything below is treated as a parsing error
     },
     {
         "name": "Apple Watch 11, 42mm",
         "url": "https://www.idealo.es/precios/207645365/apple-watch-series-11.html",
-        "target": 150.0,
-        "min_plausible": 370.0,
+        "target": 370.0,
+        "min_plausible": 270.0,
     },
 ]
 
