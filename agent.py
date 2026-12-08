@@ -13,16 +13,16 @@ from curl_cffi import requests
 # Remember to pass each variable in the `env:` section of your workflow file.
 PRODUCTS = [
     {
-        "name": "Logitech MX Master 3S",
-        "url": "https://www.idealo.es/precios/201968116/logitech-mx-master-3s.html",
+        "name": "Apple Watch 12, 42mm",
+        "url": "https://www.idealo.es/precios/214033863/apple-watch-series-12-gps-42mm-aluminio-negro-correa-deportiva-negra-s-m.html",
         "target": 70.0,         # Test value, replace with the real threshold later
-        "min_plausible": 40.0,  # Anything below is treated as a parsing error
+        "min_plausible": 400.0,  # Anything below is treated as a parsing error
     },
     {
-        "name": "Logitech MX Keys S Combo",
-        "url": "https://www.idealo.es/precios/202841996/logitech-mx-keys-s-combo-us.html",
+        "name": "Apple Watch 11, 42mm",
+        "url": "https://www.idealo.es/precios/207645365/apple-watch-series-11.html",
         "target": 150.0,
-        "min_plausible": 60.0,
+        "min_plausible": 370.0,
     },
 ]
 
